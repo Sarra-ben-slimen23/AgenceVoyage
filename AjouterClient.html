@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styleform.css">
+</head>
+<body>
+<form action="AjouterClient.php" method="post">
+    <label for="cin">CIN :</label>
+    <input type="text" name="cin" id="cin">
+
+    <label for="nom">Nom :</label>
+    <input type="text" name="nom" id="nom">
+
+    <label for="prenom">Prénom :</label>
+    <input type="text" name="prenom" id="prenom">
+
+    <label for="age">Âge :</label>
+    <input type="number" name="age" id="age">
+
+<label>Genre :</label>
+<div class="radio-group">
+    <input type="radio" name="genre" value="F" id="genreF"><label for="genreF">Femme</label>
+    <input type="radio" name="genre" value="H" id="genreG"><label for="genreG">Homme</label>
+</div>
+
+    <input type="submit" value="Inscrit">
+</form>
+
+</body>
+</html>

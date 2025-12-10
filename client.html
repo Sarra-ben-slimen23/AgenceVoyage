@@ -4,38 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styleC.css">
 </head>
 <body>
-    <form action="" method="post">
-        <header class="boutton">
-            <aside>
-                <nav>
-                    <ul>
-                        <li>
-                            <a href="home.html" target="client">Anthentifier</a>
-                        </li>
-                        <li>
-                            <a href="client.html" target="client">Mes Reservation</a>
-                        </li>
-                        <li>
-                            <a href="admin.html" target="client">Faire Reservation</a>
-                        </li>
-                        <li>
-                            <a href="admin.html" target="client">Modifier Compte</a>
-                        </li>                    
-                    </ul>
-                </nav>
-            </aside>
+    <header class="boutton">
+        <aside>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="AjouterClient.html" target="client">Anthentifier</a>
+                    </li>
+                    <li>
+                        <a href="VoyageDisponible.html" target="client">Voyage Disponible</a>
+                    </li>
+                    <li>
+                        <a href="ReservationClient.html" target="client">Mes Reservation</a>
+                    </li>
+                    <li>
+                        <a href="FaireReservationClient.html" target="client">Faire Reservation</a>
+                    </li>              
+                </ul>
+            </nav>
+        </aside>
 
-        </header>
+    </header>
 
-        <section class="">
-            CIN : <input type="text" name="cin" id="cin">
-            Nom : <input type="text" name="nom" id="nom">
-            Prenom : <input type="text" name="nom" id="nom">
-            Age : <input type="text" name="age" id="age">
-            Genre : <input type="text" name="nom" id="nom">
-        </section>
-    </form>
+    <section class="affiche">
+        <iframe src="AjouterClient.html" name="client"></iframe>
+    </section>
 </body>
 </html>

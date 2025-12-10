@@ -1,0 +1,83 @@
+/* ===== Variables de couleurs ===== */
+:root {
+    --primary-color: #1E90FF;      
+    --primary-dark: #104E8B;       
+    --secondary-color: #63B8FF;    
+    --background-color: #f0f8ff;   
+    --input-bg: #ffffff;            
+    --input-border: #a0cfff;        
+    --text-color: #104E8B;          
+    --shadow: rgba(30, 144, 255, 0.2);
+}
+
+
+
+
+/* ===== Style global ===== */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* ===== Formulaire ===== */
+form {
+    background-color: var(--input-bg);
+    padding: 15px 20px; /* réduit le padding */
+    border-radius: 12px;
+    box-shadow: 0 6px 15px var(--shadow); /* légèrement plus léger */
+    width: 320px; /* largeur un peu plus petite */
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* réduit l'espacement entre les champs */
+}
+
+/* ===== Labels ===== */
+form label {
+    font-weight: bold;
+    color: var(--text-color);
+    margin-bottom: 3px; /* réduit la marge */
+    font-size: 13px; /* légèrement plus petit */
+}
+
+/* ===== Inputs ===== */
+form input[type="text"],
+form input[type="number"] {
+    padding: 5px; /* réduit la hauteur */
+    border: 1px solid var(--input-border);
+    border-radius: 6px;
+    font-size: 13px; /* légèrement plus petit */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ===== Boutons radio ===== */
+form input[type="radio"] {
+    margin-left: 5px; /* réduit l'espace */
+    margin-right: 3px;
+    accent-color: var(--primary-color);
+    transform: scale(0.9); /* légèrement plus petit */
+}
+
+/* ===== Bouton submit ===== */
+form input[type="submit"] {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: bold;
+    padding: 7px; /* réduit le padding */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 5px; /* réduit la marge */
+    font-size: 14px;
+}
+
+form input[type="submit"]:hover {
+    background-color: var(--primary-dark);
+}
+
+

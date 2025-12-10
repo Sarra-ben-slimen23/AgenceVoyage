@@ -4,12 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styleC.css">
 </head>
 <body>
-    <form action="" method="post">
-        <header class="boutton">
-            <input type="submit" value="">
-        </header>
-    </form>
+    <header class="boutton">
+        <aside>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="ajoutervoyage.php" target="client">ajouter voyage</a>
+                    </li>
+                    <li>
+                        <a href="supprimervoyage.php" target="client">supprimer voyage</a>
+                    </li>
+                    <li>
+                        <a href="editervoyage.php" target="client">editer voyage</a>
+                    </li>
+                    <li>
+                        <a href="affichervoyage.php" target="client">afficher voyage</a>
+                    </li>
+                    <li>
+                        <a href="reservation.php" target="client">voir reservation</a>
+                    </li>  
+                    <li>
+                        <a href="afficherclient.php" target="client">afficher client</a>
+                    </li>                    
+                </ul>
+            </nav>
+        </aside>
+
+    </header>
+
+    <section class="affiche">
+        <iframe src="ajoutervoyage.php" name="client"></iframe>
+    </section>
 </body>
 </html>
